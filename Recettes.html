@@ -1,55 +1,714 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Recettes</title>
-    <link rel="stylesheet" href="Stylesheet.css">
-    <link rel="icon" type="image/png" sizes="16x16" href="Images/Icone_earl_grey.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Recettes — British Afternoon Tea</title>
+<link rel="stylesheet" href="Style.css">
+<link rel="stylesheet" href="Recettes.css">
+<link rel="icon" type="image/png" sizes="16x16" href="Images/Icone_earl_grey.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
 </head>
+<body>
 
-<header>
-    <div class="titre">
-        <a href="Index.html">
-            <img id="logo" src="Images/Icone_earl_grey.png" alt="">
-        </a>
-  
-        <a id="hs" href="Index.html">
-            <h1>British Afternoon Tea</h1>
-        </a>
-            
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
+
+<header role="banner">
+  <div class="header-inner">
+    <div class="logo-area">
+      <a href="Index.html" aria-label="British Afternoon Tea — retour à l'accueil">
+        <img id="logo" src="Images/Icone_earl_grey.png" alt="">
+      </a>
+      <a href="Index.html" id="hs" aria-hidden="true" tabindex="-1">
+        <span class="site-title">British Afternoon Tea</span>
+      </a>
     </div>
-    
-    <nav> 
-        <ul id="menu">
-            <div id="navigation">
-                <li><a href="#Tea_Time">Tea Time</a></li>
-                <li><a href="#Histoire">Histoire</a></li>
-                <li><a href="#Menu">Menu</a></li>
-                <li><a href="#Scones">Scones</a></li>
-                <li ><a id="diff" href="Recettes.html">Recettes</a></li>
-            </div>
-        </ul>
+    <button class="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    <nav aria-label="Navigation principale" id="nav-main">
+      <ul id="menu">
+        <li><a href="Index.html#tea-time">Tea Time</a></li>
+        <li><a href="Index.html#histoire">Histoire</a></li>
+        <li><a href="Index.html#menu-section">Menu</a></li>
+        <li><a href="Index.html#scones">Scones</a></li>
+        <li><a href="Recettes.html" class="accent">Recettes</a></li>
+      </ul>
     </nav>
+  </div>
 </header>
 
-<body>
-    <section>
+<main id="main-content">
 
-    </section>
-</body>
+  <!-- HERO RECETTES -->
+  <section class="recettes-hero" aria-labelledby="titre-recettes">
+    <div class="recettes-hero-inner">
+      <p class="hero-eyebrow">Cuisine britannique</p>
+      <h1 id="titre-recettes" class="hero-title">Nos <em>Recettes</em></h1>
+      <p class="recettes-hero-desc">Toutes les recettes pour recréer un Afternoon Tea authentique chez vous — des gâteaux aux sandwiches, en passant par les secrets d'infusion du thé.</p>
+    </div>
+  </section>
 
-<div id="scroll_to_top">
-    <a href="#top"><img src="Images/Top_arrow.png" alt="Retourner en haut" /></a>
-</div>
+  <!-- FILTRES -->
+  <div class="filtres-bar" role="navigation" aria-label="Filtrer les recettes">
+    <div class="filtres-inner">
+      <button class="filtre-btn active" data-filtre="tout" aria-pressed="true">Tout</button>
+      <button class="filtre-btn" data-filtre="gateau" aria-pressed="false">Gâteaux</button>
+      <button class="filtre-btn" data-filtre="the" aria-pressed="false">Thé</button>
+      <button class="filtre-btn" data-filtre="sale" aria-pressed="false">Salé</button>
+      <button class="filtre-btn" data-filtre="scones" aria-pressed="false">Scones</button>
+      <button class="filtre-btn" data-filtre="creme" aria-pressed="false">Crèmes &amp; Accompagnements</button>
+    </div>
+  </div>
 
-</body>
+  <!-- ACCORDÉON RECETTES -->
+  <section class="recettes-section" aria-label="Liste des recettes">
+    <div class="recettes-inner">
 
-<footer>
-    <p>© Cloison Louisiane - 2022</p>
+      <!-- VICTORIA SPONGE CAKE -->
+      <article class="recette-item" data-categorie="gateau" aria-labelledby="titre-victoria">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-victoria">
+          <div class="recette-header-left">
+            <span class="recette-categorie">Gâteau</span>
+            <h2 id="titre-victoria" class="recette-titre">Victoria Sponge Cake</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 45 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 8 parts</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-victoria" hidden>
+          <div class="recette-image">
+            <img src="Images/Victoria_sponge_cake.jpg" alt="Victoria Sponge Cake garni de crème et de fraises fraîches, saupoudré de sucre glace">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>225 g</span> de beurre mou</li>
+                <li><span>225 g</span> de sucre en poudre</li>
+                <li><span>4</span> œufs</li>
+                <li><span>225 g</span> de farine avec levure incorporée</li>
+                <li><span>1 c.à.c</span> d'extrait de vanille</li>
+                <li><span>2–3 c.à.s</span> de lait</li>
+                <li class="separator">Garniture</li>
+                <li><span>150 ml</span> de crème liquide entière</li>
+                <li><span>4 c.à.s</span> de confiture de fraises</li>
+                <li><span>200 g</span> de fraises fraîches</li>
+                <li><span>—</span> sucre glace pour saupoudrer</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>180°C</strong>. Beurrez et farinez deux moules ronds de 20 cm.</li>
+                <li>Battez le beurre et le sucre jusqu'à obtenir un mélange pâle et crémeux (environ 5 min).</li>
+                <li>Incorporez les œufs un à un en battant bien entre chaque ajout. Ajoutez la vanille.</li>
+                <li>Tamisez la farine et incorporez-la délicatement à la spatule. Ajoutez le lait pour assouplir la pâte.</li>
+                <li>Répartissez la pâte dans les deux moules et enfournez <strong>20–25 min</strong>, jusqu'à ce qu'un cure-dent ressorte sec.</li>
+                <li>Laissez refroidir complètement sur une grille.</li>
+                <li>Fouettez la crème en chantilly ferme. Étalez la confiture sur un gâteau, puis la crème. Disposez les fraises.</li>
+                <li>Posez le second gâteau par-dessus et saupoudrez de sucre glace.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Conseil :</strong> Le gâteau est meilleur le jour même. Pour un résultat parfait, assurez-vous que le beurre et les œufs sont à température ambiante avant de commencer.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- SCONES -->
+      <article class="recette-item" data-categorie="gateau" aria-labelledby="titre-scones">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-scones">
+          <div class="recette-header-left">
+            <span class="recette-categorie">Gâteau</span>
+            <h2 id="titre-scones" class="recette-titre">Scones Classiques</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 30 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 8 scones</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-scones" hidden>
+          <div class="recette-image">
+            <img src="Images/Scones.jpg" alt="Scones moelleux coupés en deux et garnis de confiture de fraises">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>350 g</span> de farine</li>
+                <li><span>1 c.à.c</span> de levure chimique</li>
+                <li><span>½ c.à.c</span> de sel</li>
+                <li><span>85 g</span> de beurre froid en dés</li>
+                <li><span>3 c.à.s</span> de sucre en poudre</li>
+                <li><span>175 ml</span> de lait entier</li>
+                <li><span>1</span> œuf battu (dorure)</li>
+                <li class="separator">Pour servir</li>
+                <li><span>—</span> confiture de fraises</li>
+                <li><span>—</span> clotted cream</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>220°C</strong>. Tapissez une plaque de papier cuisson.</li>
+                <li>Mélangez la farine, la levure et le sel. Incorporez le beurre du bout des doigts jusqu'à obtenir une texture sableuse.</li>
+                <li>Ajoutez le sucre, puis le lait progressivement. Mélangez jusqu'à former une pâte souple — ne travaillez pas trop la pâte.</li>
+                <li>Sur un plan fariné, abaissez la pâte à <strong>2,5 cm</strong> d'épaisseur. Découpez des ronds à l'emporte-pièce de 6 cm.</li>
+                <li>Disposez sur la plaque, badigeonnez d'œuf battu et enfournez <strong>12–15 min</strong> jusqu'à dorure.</li>
+                <li>Laissez tiédir et servez avec confiture et clotted cream.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Le débat cornouaillais :</strong> En Cornouailles, on étale d'abord la crème puis la confiture. Dans le Devon, c'est l'inverse. À vous de choisir votre camp !
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- BATTENBERG CAKE -->
+      <article class="recette-item" data-categorie="gateau" aria-labelledby="titre-battenberg">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-battenberg">
+          <div class="recette-header-left">
+            <span class="recette-categorie">Gâteau</span>
+            <h2 id="titre-battenberg" class="recette-titre">Battenberg Cake</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 1h30</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 8 parts</span>
+              <span><i data-lucide="star" class="meta-icon"></i><i data-lucide="star" class="meta-icon"></i> Intermédiaire</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-battenberg" hidden>
+          <div class="recette-image">
+            <img src="Images/Battenberg_Cake.png" alt="Battenberg Cake tranché révélant sa génoise bicolore rose et jaune enrobée de pâte d'amandes">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>175 g</span> de beurre mou</li>
+                <li><span>175 g</span> de sucre</li>
+                <li><span>3</span> œufs</li>
+                <li><span>175 g</span> de farine avec levure</li>
+                <li><span>½ c.à.c</span> d'extrait d'amande</li>
+                <li><span>—</span> colorant rose alimentaire</li>
+                <li class="separator">Assemblage</li>
+                <li><span>4 c.à.s</span> de confiture d'abricot</li>
+                <li><span>500 g</span> de pâte d'amandes</li>
+                <li><span>—</span> sucre glace pour étaler</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>180°C</strong>. Beurrez un moule carré de 20 cm, divisé en deux avec une cloison en papier aluminium.</li>
+                <li>Préparez la pâte : battez le beurre et le sucre, incorporez les œufs, puis la farine et l'extrait d'amande.</li>
+                <li>Divisez la pâte en deux. Colorez une moitié en rose avec le colorant. Versez chaque pâte d'un côté du moule.</li>
+                <li>Enfournez <strong>25–30 min</strong>. Laissez refroidir complètement.</li>
+                <li>Découpez chaque gâteau en 2 bandes égales. Faites chauffer la confiture d'abricot.</li>
+                <li>Assemblez en damier : rose-jaune / jaune-rose, en collant les bandes avec la confiture chaude.</li>
+                <li>Étalez la pâte d'amandes en rectangle sur un plan sucré. Badigeonnez l'extérieur du gâteau de confiture.</li>
+                <li>Enroulez le gâteau dans la pâte d'amandes, soudez le dessous et coupez les extrémités nettement.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Conseil :</strong> Utilisez un couteau bien chaud pour trancher le Battenberg — il ne s'écrasera pas et les carreaux seront parfaitement nets.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- APPLE PIE -->
+      <article class="recette-item" data-categorie="gateau" aria-labelledby="titre-applepie">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-applepie">
+          <div class="recette-header-left">
+            <span class="recette-categorie">Gâteau</span>
+            <h2 id="titre-applepie" class="recette-titre">Apple Pie</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 1h15</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 6 parts</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-applepie" hidden>
+          <div class="recette-image">
+            <img src="Images/Apple_Pie.png" alt="Apple Pie entière sur plateau en bois avec une croûte dorée en treillis">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li class="separator">Pâte brisée</li>
+                <li><span>300 g</span> de farine</li>
+                <li><span>150 g</span> de beurre froid en dés</li>
+                <li><span>1 pincée</span> de sel</li>
+                <li><span>6–8 c.à.s</span> d'eau froide</li>
+                <li class="separator">Garniture</li>
+                <li><span>1 kg</span> de pommes (Bramley ou Granny Smith)</li>
+                <li><span>100 g</span> de sucre roux</li>
+                <li><span>1 c.à.c</span> de cannelle</li>
+                <li><span>½ c.à.c</span> de muscade</li>
+                <li><span>1</span> œuf battu (dorure)</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préparez la pâte : sablez farine, beurre et sel. Ajoutez l'eau cuillère par cuillère jusqu'à former une boule. Réfrigérez <strong>30 min</strong>.</li>
+                <li>Pelez, épépinez et tranchez les pommes. Mélangez avec le sucre, la cannelle et la muscade.</li>
+                <li>Préchauffez le four à <strong>200°C</strong>. Divisez la pâte en deux. Étalez une moitié et foncez un moule à tarte de 23 cm.</li>
+                <li>Garnissez généreusement de pommes épicées. Étalez la seconde moitié de pâte et couvrez la tarte.</li>
+                <li>Soudez les bords, faites quelques entailles sur le dessus pour laisser la vapeur s'échapper. Dorez à l'œuf.</li>
+                <li>Enfournez <strong>45–50 min</strong> jusqu'à coloration dorée. Servez tiède avec de la crème anglaise ou de la glace vanille.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Conseil :</strong> Les pommes Bramley sont les préférées des Britanniques pour leur goût acidulé qui équilibre parfaitement le sucre.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- EARL GREY — INFUSION -->
+      <article class="recette-item" data-categorie="the" aria-labelledby="titre-the">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-the">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--the">Thé</span>
+            <h2 id="titre-the" class="recette-titre">Earl Grey — Guide d'infusion</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 4–5 min</span>
+              <span><i data-lucide="coffee" class="meta-icon"></i> 2 tasses</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-the" hidden>
+          <div class="recette-image">
+            <img src="Images/Earl_Grey.png" alt="Feuilles d'Earl Grey en vrac parfumées à la bergamote dans une soucoupe en porcelaine dorée">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Il vous faut</h3>
+              <ul>
+                <li><span>2 c.à.c</span> de feuilles d'Earl Grey (ou 2 sachets)</li>
+                <li><span>500 ml</span> d'eau fraîchement bouillie</li>
+                <li><span>—</span> lait (optionnel)</li>
+                <li><span>—</span> sucre (optionnel)</li>
+                <li><span>—</span> rondelle de citron (optionnel)</li>
+                <li class="separator">Températures selon le thé</li>
+                <li><span>95°C</span> Earl Grey classique (noir)</li>
+                <li><span>80°C</span> Earl Grey vert</li>
+                <li><span>70°C</span> Earl Grey blanc</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Infusion parfaite</h3>
+              <ol>
+                <li><strong>Préchauffez</strong> la théière avec un peu d'eau chaude, puis videz-la. Cela maintient la température d'infusion stable.</li>
+                <li><strong>Dosez</strong> : 1 cuillère à café de feuilles par tasse, plus une "pour la théière".</li>
+                <li><strong>Température de l'eau</strong> : ne faites jamais bouillir l'eau à gros bouillons — stoppez à <strong>95°C</strong> (premières bulles). L'eau trop chaude brûle les feuilles et rend le thé amer.</li>
+                <li><strong>Infusez</strong> exactement <strong>3 à 5 minutes</strong>. En dessous, le thé est fade ; au-delà, il devient tannique et amer.</li>
+                <li><strong>Retirez</strong> les feuilles immédiatement. Ne laissez jamais infuser plus longtemps.</li>
+                <li><strong>Servez</strong> dans des tasses préchauffées. L'Earl Grey se déguste nature, avec un nuage de lait ou une rondelle de citron — jamais les deux à la fois.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Le saviez-vous ?</strong> L'Earl Grey doit son nom au Premier ministre britannique Charles Grey (1830–1834). La bergamote, agrume méditerranéen, lui donne son arôme floral caractéristique.
+              </div>
+              <div class="the-tableau" role="table" aria-label="Durées d'infusion par type de thé">
+                <div class="the-tableau-titre">Récapitulatif des durées</div>
+                <div class="the-row the-row--header" role="row">
+                  <span role="columnheader">Type</span>
+                  <span role="columnheader">Température</span>
+                  <span role="columnheader">Durée</span>
+                </div>
+                <div class="the-row" role="row">
+                  <span role="cell">Earl Grey noir</span>
+                  <span role="cell">95°C</span>
+                  <span role="cell">3–5 min</span>
+                </div>
+                <div class="the-row" role="row">
+                  <span role="cell">Earl Grey vert</span>
+                  <span role="cell">80°C</span>
+                  <span role="cell">2–3 min</span>
+                </div>
+                <div class="the-row" role="row">
+                  <span role="cell">Earl Grey blanc</span>
+                  <span role="cell">70°C</span>
+                  <span role="cell">2–4 min</span>
+                </div>
+                <div class="the-row" role="row">
+                  <span role="cell">English Breakfast</span>
+                  <span role="cell">95–100°C</span>
+                  <span role="cell">3–4 min</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- FINGER SANDWICHES -->
+      <article class="recette-item" data-categorie="sale" aria-labelledby="titre-sandwiches">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-sandwiches">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--sale">Salé</span>
+            <h2 id="titre-sandwiches" class="recette-titre">Finger Sandwiches</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 20 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 24 sandwiches</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-sandwiches" hidden>
+          <div class="recette-image">
+            <img src="Images/Finger_sandwiches.png" alt="Assortiment de finger sandwiches au concombre, saumon fumé, œuf mayo et jambon">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>1 miche</span> de pain de mie blanc (sans croûte)</li>
+                <li><span>—</span> beurre doux ramolli</li>
+                <li class="separator">Garniture concombre</li>
+                <li><span>1</span> concombre</li>
+                <li><span>150 g</span> de fromage frais</li>
+                <li><span>—</span> aneth, sel, poivre</li>
+                <li class="separator">Garniture saumon</li>
+                <li><span>150 g</span> de saumon fumé</li>
+                <li><span>100 g</span> de cream cheese</li>
+                <li><span>—</span> citron, aneth</li>
+                <li class="separator">Garniture œuf mayo</li>
+                <li><span>4</span> œufs durs</li>
+                <li><span>3 c.à.s</span> de mayonnaise</li>
+                <li><span>—</span> ciboulette, moutarde</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li><strong>Préparez les garnitures.</strong> Concombre : épluchez et tranchez finement le concombre, égouttez-le 10 min sur du papier absorbant, mélangez avec le fromage frais et l'aneth. Saumon : mixez le cream cheese avec le jus de citron et l'aneth. Œuf mayo : écrasez les œufs durs à la fourchette avec la mayonnaise, la moutarde et la ciboulette.</li>
+                <li>Beurrez légèrement chaque tranche de pain — le beurre crée une barrière imperméable et empêche le pain de détremper.</li>
+                <li>Étalez généreusement la garniture choisie sur une tranche. Refermez avec une seconde tranche beurrée.</li>
+                <li>Retirez soigneusement les croûtes avec un couteau bien aiguisé.</li>
+                <li>Découpez chaque sandwich en <strong>3 rectangles</strong> (les "fingers") ou en 2 triangles.</li>
+                <li>Couvrez d'un linge humide et réfrigérez jusqu'au service. Ne préparez pas plus de 2h à l'avance.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Présentation :</strong> Alternez les garnitures sur le plat de service pour un effet visuel soigné. Les sandwiches concombre sont toujours les plus emblématiques — ne les oubliez pas !
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+
+      <!-- POTATO SCONES -->
+      <article class="recette-item" data-categorie="scones" aria-labelledby="titre-potato">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-potato">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--scones">Scones</span>
+            <h2 id="titre-potato" class="recette-titre">Tattie Scones <em style="font-size:16px; color:var(--muted)">— Écosse</em></h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 25 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 8 scones</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-potato" hidden>
+          <div class="recette-image">
+            <img src="Images/potato_scones.png" alt="Tattie Scones écossais dorés en triangle sur une assiette grise avec un petit drapeau écossais">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>500 g</span> de pommes de terre cuites, écrasées</li>
+                <li><span>100 g</span> de farine</li>
+                <li><span>30 g</span> de beurre fondu</li>
+                <li><span>½ c.à.c</span> de sel</li>
+                <li><span>—</span> beurre pour la cuisson</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Écrasez les pommes de terre encore chaudes avec le beurre fondu et le sel jusqu'à obtenir une purée lisse.</li>
+                <li>Incorporez la farine progressivement pour former une pâte souple et non collante. Ne travaillez pas trop la pâte.</li>
+                <li>Sur un plan fariné, abaissez la pâte à environ <strong>5 mm</strong> d'épaisseur. Découpez en cercles puis en quartiers (triangles).</li>
+                <li>Faites chauffer une poêle à feu moyen avec un peu de beurre. Faites cuire les scones <strong>3–4 min de chaque côté</strong> jusqu'à ce qu'ils soient bien dorés.</li>
+                <li>Servez chauds avec du beurre, ou frits dans du bacon graisse pour un vrai petit-déjeuner écossais.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Tradition :</strong> Les Tattie Scones font partie intégrante du "Full Scottish Breakfast". Ils se conservent 2 jours au frais et se réchauffent très bien à la poêle.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- PUMPKIN SCONES -->
+      <article class="recette-item" data-categorie="scones" aria-labelledby="titre-pumpkin">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-pumpkin">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--scones">Scones</span>
+            <h2 id="titre-pumpkin" class="recette-titre">Pumpkin Scones <em style="font-size:16px; color:var(--muted)">— Australie</em></h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 35 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 10 scones</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-pumpkin" hidden>
+          <div class="recette-image">
+            <img src="Images/Pumpkin_Scones.jpg" alt="Pumpkin Scones australiens moelleux avec des morceaux de courge et des herbes fraîches">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>250 g</span> de courge butternut cuite, écrasée</li>
+                <li><span>300 g</span> de farine avec levure</li>
+                <li><span>30 g</span> de beurre</li>
+                <li><span>1 c.à.s</span> de sucre</li>
+                <li><span>1 pincée</span> de sel</li>
+                <li><span>60 ml</span> de lait (si nécessaire)</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>220°C</strong>. Tapissez une plaque de papier cuisson.</li>
+                <li>Frottez le beurre dans la farine jusqu'à obtenir une texture sableuse. Ajoutez le sucre et le sel.</li>
+                <li>Incorporez la courge écrasée et mélangez pour former une pâte souple. Ajoutez un peu de lait si la pâte est trop sèche.</li>
+                <li>Sur un plan fariné, abaissez à <strong>2,5 cm</strong> d'épaisseur. Découpez à l'emporte-pièce.</li>
+                <li>Disposez sur la plaque et enfournez <strong>12–15 min</strong> jusqu'à légère dorure.</li>
+                <li>Servez chauds avec du beurre et de la confiture ou de la crème fraîche.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Lady Flo :</strong> La recette originale de Lady Flo Bjelke-Peterson ne contenait pas d'épices — contrairement aux versions américaines. Restez sur la simplicité pour l'authenticité australienne.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- CHOCOLATE SCONES -->
+      <article class="recette-item" data-categorie="scones" aria-labelledby="titre-choco">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-choco">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--scones">Scones</span>
+            <h2 id="titre-choco" class="recette-titre">Scones aux Pépites de Chocolat <em style="font-size:16px; color:var(--muted)">— États-Unis</em></h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 30 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 8 scones</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-choco" hidden>
+          <div class="recette-image">
+            <img src="Images/Chocolate-Scones.jpg" alt="Scones aux pépites de chocolat sur une grille, moelleux et dorés">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>300 g</span> de farine</li>
+                <li><span>1 c.à.s</span> de levure chimique</li>
+                <li><span>60 g</span> de sucre</li>
+                <li><span>½ c.à.c</span> de sel</li>
+                <li><span>85 g</span> de beurre froid en dés</li>
+                <li><span>180 ml</span> de crème liquide entière</li>
+                <li><span>1</span> œuf</li>
+                <li><span>150 g</span> de pépites de chocolat noir</li>
+                <li><span>1 c.à.c</span> d'extrait de vanille</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>200°C</strong>. Tapissez une plaque de papier cuisson.</li>
+                <li>Mélangez farine, levure, sucre et sel. Incorporez le beurre froid du bout des doigts jusqu'à texture sableuse.</li>
+                <li>Ajoutez les pépites de chocolat et mélangez.</li>
+                <li>Battez l'œuf avec la crème et la vanille. Versez sur le mélange sec et mélangez jusqu'à obtenir une pâte — ne pas trop travailler.</li>
+                <li>Formez un disque de <strong>2,5 cm</strong> d'épaisseur sur un plan fariné. Découpez en 8 parts comme une pizza, ou à l'emporte-pièce.</li>
+                <li>Enfournez <strong>14–16 min</strong> jusqu'à dorure. Laissez refroidir 5 min avant de servir.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Conseil :</strong> Pour des pépites bien réparties et une texture optimale, gardez tous les ingrédients bien froids jusqu'au dernier moment. Le beurre froid est le secret d'un scone feuilleté.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+
+      <!-- CLOTTED CREAM -->
+      <article class="recette-item" data-categorie="creme" aria-labelledby="titre-clotted">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-clotted">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--creme">Crèmes &amp; Accompagnements</span>
+            <h2 id="titre-clotted" class="recette-titre">Clotted Cream</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 12h</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 200 g</span>
+              <span><i data-lucide="star" class="meta-icon"></i><i data-lucide="star" class="meta-icon"></i> Intermédiaire</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-clotted" hidden>
+          <div class="recette-image">
+            <img src="Images/Clotted-Cream.jpg" alt="Scones servis avec de la clotted cream et de la confiture de fraises dans des petits verres">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>500 ml</span> de crème liquide entière (min. 40% MG)</li>
+                <li class="separator">Matériel</li>
+                <li><span>—</span> plat large et peu profond</li>
+                <li><span>—</span> four réglable à basse température</li>
+                <li><span>—</span> film alimentaire</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li>Préchauffez le four à <strong>80°C</strong> (chaleur statique, pas de ventilation). La température basse et constante est la clé.</li>
+                <li>Versez la crème dans un plat large et peu profond — plus la surface est grande, plus la clotted cream sera épaisse. La crème doit faire environ <strong>3–4 cm</strong> de hauteur.</li>
+                <li>Enfournez sans couvrir pendant <strong>10 à 12 heures</strong> (idéalement toute la nuit). Une croûte dorée et légèrement ridée doit se former en surface.</li>
+                <li>Sortez du four et laissez refroidir à température ambiante, puis réfrigérez <strong>au minimum 8 heures</strong> sans toucher.</li>
+                <li>Récupérez délicatement la croûte épaisse à la cuillère — c'est la clotted cream. Le liquide en dessous est du petit-lait, vous pouvez le conserver pour des scones ou des pancakes.</li>
+                <li>Conservez dans un pot hermétique au réfrigérateur jusqu'à <strong>5 jours</strong>. Servez à température ambiante sur des scones avec de la confiture de fraises.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Astuce :</strong> Si vous ne trouvez pas de crème à 40% MG, utilisez de la crème entière classique à 30% — le résultat sera un peu moins épais mais tout aussi délicieux. Évitez absolument les crèmes allégées.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+</main>
+
+<a id="scroll_to_top" href="#main-content" aria-label="Retourner en haut de la page">↑</a>
+
+<footer role="contentinfo">
+  <p>© Cloison Louisiane — 2022</p>
 </footer>
+
+<script>
+  // Accordéon
+  lucide.createIcons();
+
+  document.querySelectorAll('.recette-header').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      const contenu = document.getElementById(btn.getAttribute('aria-controls'));
+      const chevron = btn.querySelector('.recette-chevron');
+
+      // Ferme tous les autres
+      lucide.createIcons();
+
+  document.querySelectorAll('.recette-header').forEach(other => {
+        if (other !== btn) {
+          other.setAttribute('aria-expanded', 'false');
+          other.closest('.recette-item').classList.remove('open');
+          const otherContenu = document.getElementById(other.getAttribute('aria-controls'));
+          const otherChevron = other.querySelector('.recette-chevron');
+          otherContenu.hidden = true;
+          otherChevron.textContent = '+';
+        }
+      });
+
+      // Toggle courant
+      btn.setAttribute('aria-expanded', !expanded);
+      contenu.hidden = expanded;
+      chevron.textContent = expanded ? '+' : '−';
+      btn.closest('.recette-item').classList.toggle('open', !expanded);
+
+      // Scroll vers le début de la recette si on l'ouvre
+      if (!expanded) {
+        setTimeout(() => {
+          btn.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }, 50);
+      }
+    });
+  });
+
+  // Filtres
+  document.querySelectorAll('.filtre-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filtre-btn').forEach(b => {
+        b.classList.remove('active');
+        b.setAttribute('aria-pressed', 'false');
+      });
+      btn.classList.add('active');
+      btn.setAttribute('aria-pressed', 'true');
+
+      const filtre = btn.dataset.filtre;
+      document.querySelectorAll('.recette-item').forEach(item => {
+        if (filtre === 'tout' || item.dataset.categorie === filtre) {
+          item.style.display = '';
+        } else {
+          item.style.display = 'none';
+          // Ferme si caché
+          const header = item.querySelector('.recette-header');
+          header.setAttribute('aria-expanded', 'false');
+          item.classList.remove('open');
+          const contenu = document.getElementById(header.getAttribute('aria-controls'));
+          contenu.hidden = true;
+          header.querySelector('.recette-chevron').textContent = '+';
+        }
+      });
+    });
+  });
+</script>
+
+<script>
+  const burgerBtn = document.querySelector('.burger-btn');
+  const nav = document.querySelector('nav');
+
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = burgerBtn.classList.toggle('open');
+    nav.classList.toggle('open', isOpen);
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
 </html>

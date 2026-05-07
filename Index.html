@@ -1,177 +1,197 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>British Afternoon Tea</title>
-    <link rel="stylesheet" href="Style.css">
-    <link rel="icon" type="image/png" sizes="16x16" href="Images/Icone_earl_grey.png">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>British Afternoon Tea</title>
+<link rel="stylesheet" href="Style.css">
+<link rel="icon" type="image/png" sizes="16x16" href="Images/Icone_earl_grey.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Lato:wght@300;400&display=swap" rel="stylesheet">
 </head>
-
-<header>
-    <div class="titre">
-        <a href="Index.html">
-            <img id="logo" src="Images/Icone_earl_grey.png" alt="">
-        </a>
-  
-        <a id="hs" href="Index.html">
-            <h1>British Afternoon Tea</h1>
-        </a>
-    </div>
-    
-    <nav> 
-        <ul id="menu">
-            <div id="navigation">
-                <li><a href="#Tea_Time">Tea Time</a></li>
-                <li><a href="#Histoire">Histoire</a></li>
-                <li><a href="#Menu">Menu</a></li>
-                <li><a href="#Scones">Scones</a></li>
-                <li ><a id="diff" href="Recettes.html">Recettes</a></li>
-            </div>
-        </ul>
-    </nav>
-</header>
-
 <body>
 
-    <section id="Section_Tea_Time">
-        <div >
-                <img id="Tea_Time" src="Images/British_afternoon_tea.jpg">
-            </div>
-       
-            <div id="Texte_Tea_Time">
-            <h2>Tea Time</h2>
-                <p>Le tea time est un repas semblable au brunch ou au goûter qui se déguste dans l'après-midi. L'Afternoon tea est un rite social, un moment de partage qui qui se déroule aux environs de 17h où l'hôte prépare des mini sandwiches et des petits gâteaux.</p>
-        </div>
+<!-- Lien d'évitement pour les utilisateurs clavier -->
+<a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
-        
-
-</section>
-
-<section id="Histoire">
-        <h2>Histoire</h2>
-        <p>Tout d'abord le thé devient populaire grâce à la Duchesse de Bedfort (XIXème siècles) qui lors d'une fin d'après-midi se plaint du temps d'attente entre le déjeuner et le souper. <br>
-        À l'époque il était courant de consommer deux repas principaux par jour à cause de la révolution industrielle qui bouleversa les emplois du temps et favorisa l’émergence noble. <br>
-        La solution de la Duchesse était simple, une théière, et une collation légère qu'elle dégustait en privé dans ses appartements. Suite à cela elle se mit à invité des amis à l'abbaye de Woburn (Bedfordshire, Angleterre). Ce fut tellement un succès qu'elle décida de continuer ces festivités à son retour à Londres, ainsi il servait à se créer des contacts et devient un rite social.
-        </p>
-</section> 
-
-    <section id="Section_Menu">
-<div id="Texte_Menu">
-    <h2>Menu</h2>
-    <p>Traditionellement on trouve sur une table magnifiquement décorée, un joli service à thé, du Earl Grey (thé noir et bergamote), des Fingers Sandwiches (mini sandwiches coupés en rectangle de la taille d'un doigt). <br>
-    On y mange aussi un Victoria Sponge Cake (gâteau à la génoise moelleuse avec de la crème fouettée, de la confiture de fraises et des fraises), un Bettenberg Cake (gâteau rectangulaire à la génoise bicolor jaune et rose avec de la confiture d'abricot enroulé dans de la pâte d'amandes) et bien sûr des Scones. On peut aussi changer certains mets pour des Cupcakes, une Tarte, d'autres gâteaux ou des Muffins. </p>
-</div>
-
-<div id="Menu">
-    <img src="Images/pexels-jill-wellington-3776948.jpg" alt="">
-</div>
-
-</section>
-
-<section id="Pâtisserie">
-<div id="Pie">
-    <figure> 
-        <img src="Images/Victoria_sponge_cake.jpg" alt="">
-
-        <figcaption>Victoria Sponge Cake</figcaption>
-    </figure>
-
-    <figure>
-        <img src="Images/Battenberg_Cake.jpg" alt="">
-
-        <figcaption>Battenberg Cake</figcaption>
-    </figure>        
-    
-    <figure>
-        <img src="Images/Scones.jpg" alt="">
-
-        <figcaption>Scones</figcaption>
-    </figure>
-</div>
-
-<div id="Pie2">
-    <figure>
-        <img src="Images/Finger_sandwiches.jpg" alt="">
-
-        <figcaption>Finger Sandwiches</figcaption>
-    </figure>
-
-    <figure>
-        <img src="Images/Apple_Pie.jpg" alt="">
-
-        <figcaption>Apple Pie</figcaption>
-    </figure>
-
-    <figure>
-        <img src="Images/Earl_Grey.jpg" alt="">
-
-        <figcaption>Earl Grey</figcaption>
-    </figure>
+<header role="banner">
+  <div class="header-inner">
+    <div class="logo-area">
+      <a href="Index.html" aria-label="British Afternoon Tea — retour à l'accueil">
+        <img id="logo" src="Images/Icone_earl_grey.png" alt="">
+      </a>
+      <a href="Index.html" id="hs" aria-hidden="true" tabindex="-1">
+        <span class="site-title">British Afternoon Tea</span>
+      </a>
     </div>
-</section>
+    <button class="burger-btn" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    <nav aria-label="Navigation principale" id="nav-main">
+      <ul id="menu">
+        <li><a href="#tea-time">Tea Time</a></li>
+        <li><a href="#histoire">Histoire</a></li>
+        <li><a href="#menu-section">Menu</a></li>
+        <li><a href="#scones">Scones</a></li>
+        <li><a href="Recettes.html" class="accent">Recettes</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
 
+<main id="main-content">
 
-<section id="Section_Scones">
-    <div>
-        <h2>Scones</h2>
-        <p>Le Scones original est rond et plat générallement de la taille d'un dessous de verre. Il est légèrement sucré mais peux aussi être salé, fait d'avoine et sans levain dans une poêle. Il peut contenir du fromage, des dattes, du raisins ou des groseilles. Pour le service il est coupé en quart, en triangle ou tout simplement en entier pour le couper en deux avec les mains.
+  <!-- HERO -->
+  <section id="tea-time" class="hero" aria-labelledby="hero-title">
+    <div class="hero-text">
+      <p class="hero-eyebrow">Rituel britannique — Depuis le XIXème siècle</p>
+      <h1 id="hero-title" class="hero-title">L'art du<br><em>Tea Time</em></h1>
+      <p class="hero-desc">Un repas semblable au brunch, dégusté dans l'après-midi. Un moment de partage et d'élégance, servi aux environs de 17h avec des mini sandwiches et de délicieux petits gâteaux.</p>
+      <a href="#histoire" class="hero-cta">Découvrir l'histoire →</a>
     </div>
-</section>
-
-<section class="Section_Scones2">
-    <div class="Texte_Scones2">
-        <p>Les scones sont mangés avec de la confiture de fraises et de la crème épaisse appelée clotted cream. Nous pouvons trouver des variantes tel que des scones aux pépites de chocolat, aux cranberries, aux myrtilles ou aux noisettes aux États-Unis.</p>
-        </p>
+    <div class="hero-image" role="img" aria-label="Table dressée pour un Afternoon Tea anglais traditionnel">
+      <img src="Images/British_afternoon_tea.jpg" alt="">
     </div>
+  </section>
 
-    <div id="Scones2">
-        <img src="Images/Chocolate-Scones.jpg" alt="">
+  <div class="ornament" aria-hidden="true">— ✦ —</div>
+
+  <!-- HISTOIRE -->
+  <section id="histoire" aria-labelledby="titre-histoire">
+    <div class="section-histoire">
+      <p class="section-label" aria-hidden="true">Histoire<span></span></p>
+      <div class="section-content">
+        <h2 id="titre-histoire">Une tradition née de l'impatience</h2>
+        <p>Tout débute avec la Duchesse de Bedford au XIXème siècle, qui se plaint du long temps d'attente entre le déjeuner et le souper. À l'époque, deux repas principaux par jour seulement — héritage de la révolution industrielle qui bouleversait les emplois du temps.</p>
+        <p>Sa solution ? Une théière et une collation légère dans ses appartements. Elle se mit bientôt à inviter des amis à l'abbaye de Woburn, dans le Bedfordshire, en Angleterre. Le succès fut tel qu'à son retour à Londres, le rituel devint un véritable rite social pour se créer des contacts.</p>
+      </div>
     </div>
-</section>
+  </section>
 
-
-
-<section class="Section_Scones2">
-    <div>
-        <img src="Images/potato_scones.jpg" alt="">
+  <!-- MENU -->
+  <section id="menu-section" class="menu-band" aria-labelledby="titre-menu">
+    <div class="menu-inner">
+      <div class="menu-img">
+        <img src="Images/pexels-jill-wellington-3776948.jpg" alt="Service à thé élégant avec tasses, théière et petits gâteaux disposés sur une table">
+      </div>
+      <div class="menu-text">
+        <h2 id="titre-menu">La table du<br>Afternoon Tea</h2>
+        <p>Traditionnellement dressée avec soin, on y trouve un service à thé, de l'Earl Grey (thé noir et bergamote), des Finger Sandwiches coupés en rectangle de la taille d'un doigt.</p>
+        <p>S'y ajoutent le Victoria Sponge Cake à la génoise moelleuse, le Battenberg Cake à la génoise bicolore jaune et rose enroulé dans de la pâte d'amandes, et bien sûr les incontournables Scones. Des variations comme des Cupcakes, une Tarte ou des Muffins complètent parfois le service.</p>
+      </div>
     </div>
+  </section>
 
-    <div class="Texte_Scones2">
-        <p>
-            Les écossais et les irlandais ont inclus de savoureuse variantes commes le Scones Soda qui tient son nom du bicarbonate de soude (bicarbonate of soda ou baking soda) utilisé à la place du levain ou les scones de pommes de terre (Potato Scones) aussi appelé Tattie Scones ressemblent à une crêpe et sont servis frits lors d'un déjeuner écossais.
-        </p>
+  <!-- GALERIE PÂTISSERIES -->
+  <section class="gallery" id="patisseries" aria-labelledby="titre-patisseries">
+    <div class="gallery-header">
+      <h2 id="titre-patisseries">Les pâtisseries</h2>
+      <span class="gallery-sub" aria-hidden="true">Six incontournables</span>
     </div>
-</section>
+    <ul class="gallery-grid" role="list">
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Finger_sandwiches.png" alt="Assortiment de finger sandwiches au concombre, saumon fumé, œuf mayo et jambon, servis sur un plat de porcelaine anglaise">
+          <figcaption>Finger Sandwiches</figcaption>
+        </figure>
+      </li>
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Earl_Grey.png" alt="Feuilles d'Earl Grey en vrac parfumées à la bergamote et aux fleurs de bleuet, présentées dans une soucoupe en porcelaine dorée">
+          <figcaption>Earl Grey</figcaption>
+        </figure>
+      </li>
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Victoria_sponge_cake.jpg" alt="Victoria Sponge Cake garni de crème et de fraises fraîches, saupoudré de sucre glace">
+          <figcaption>Victoria Sponge Cake</figcaption>
+        </figure>
+      </li>
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Battenberg_Cake.png" alt="Battenberg Cake tranché révélant sa génoise bicolore rose et jaune enrobée de pâte d'amandes">
+          <figcaption>Battenberg Cake</figcaption>
+        </figure>
+      </li>
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Scones.jpg" alt="Scones moelleux coupés en deux et garnis de confiture de fraises, servis sur un plan de travail en marbre">
+          <figcaption>Scones</figcaption>
+        </figure>
+      </li>
+      <li class="gallery-item">
+        <figure>
+          <img src="Images/Apple_Pie.png" alt="Apple Pie entière sur plateau en bois, avec une croûte dorée en treillis et des pommes fraîches">
+          <figcaption>Apple Pie</figcaption>
+        </figure>
+      </li>
+    </ul>
+  </section>
 
-<section class="Section_Scones2">
-    <div class="Texte_Scones2">
-        <p>
-            Pendant les années 70 l'ancienne sénatrice et femme du premier ministre du Queensland en Australie Lady Flo Bjelke-Peterson devient célèbre pour sa recette de scones à la citrouille (Pumpkin Scones).
-        </p>
+  <!-- SCONES -->
+  <section id="scones" class="scones-section" aria-labelledby="titre-scones">
+    <div class="scones-inner">
+      <h2 id="titre-scones">Le Scone, star du Tea Time</h2>
+      <div class="scones-grid">
+
+        <article class="scone-card" aria-labelledby="scone-classique">
+          <p class="scone-flag">Original écossais</p>
+          <h3 id="scone-classique">Scone Classique</h3>
+          <p>Rond et plat, de la taille d'un dessous de verre, légèrement sucré ou salé. Fait d'avoine, sans levain. Peut contenir du fromage, des dattes, du raisin ou des groseilles. Servi avec confiture de fraises et clotted cream.</p>
+        </article>
+
+        <article class="scone-card" aria-labelledby="scone-americain">
+          <p class="scone-flag">Variations américaines</p>
+          <h3 id="scone-americain">Scones Gourmands</h3>
+          <p>Aux pépites de chocolat, aux cranberries, aux myrtilles ou aux noisettes — les États-Unis se sont approprié la recette avec beaucoup de générosité et de créativité.</p>
+        </article>
+
+        <article class="scone-card" aria-labelledby="scone-ecossais">
+          <p class="scone-flag">Écosse & Irlande</p>
+          <h3 id="scone-ecossais">Scone Soda & Tattie</h3>
+          <p>Le Scone Soda tient son nom du bicarbonate de soude utilisé à la place du levain. Les Tattie Scones (Potato Scones) ressemblent à une crêpe et sont servis frits lors d'un déjeuner écossais.</p>
+        </article>
+
+      </div>
+      <div class="scones-bottom">
+        <article class="scone-card scone-card--centered" aria-labelledby="scone-australien">
+          <p class="scone-flag">Australie — années 70</p>
+          <h3 id="scone-australien">Pumpkin Scones</h3>
+          <p>Lady Flo Bjelke-Peterson, ancienne sénatrice et femme du premier ministre du Queensland, devint célèbre pour sa délicieuse recette de scones à la citrouille.</p>
+        </article>
+      </div>
     </div>
+  </section>
 
-    <div>
-        <img src="Images/Pumpkin_Scones.jpg" alt="">
-    </div>
-</section>
+</main>
 
-<section>
-    <div></div>
-</section>
+<a id="scroll_to_top" href="#main-content" aria-label="Retourner en haut de la page">↑</a>
 
-<div id="scroll_to_top">
-    <a href="#top"><img src="Images/Top_arrow.png" alt="Retourner en haut" /></a>
-</div>
-
-</body>
-
-<footer>
-    <p>© Cloison Louisiane - 2022</p>
+<footer role="contentinfo">
+  <p>© Cloison Louisiane — 2022</p>
 </footer>
 
+<script>
+  const burgerBtn = document.querySelector('.burger-btn');
+  const nav = document.querySelector('nav');
+
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = burgerBtn.classList.toggle('open');
+    nav.classList.toggle('open', isOpen);
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+
+  // Ferme le menu au clic sur un lien
+  document.querySelectorAll('nav a').forEach(link => {
+    link.addEventListener('click', () => {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+</script>
+</body>
 </html>
