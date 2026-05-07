@@ -137,19 +137,28 @@
       <h2 id="titre-scones">Le Scone, star du Tea Time</h2>
       <div class="scones-grid">
 
-        <article class="scone-card" aria-labelledby="scone-classique">
+        <article class="scone-card scone-classique" aria-labelledby="scone-classique">
+            <div class="scone-card-img">
+                <img src="Images/Scones.jpg" alt="Scones classiques dorés, servis avec confiture de fraises et clotted cream">
+            </div>
           <p class="scone-flag">Original écossais</p>
           <h3 id="scone-classique">Scone Classique</h3>
           <p>Rond et plat, de la taille d'un dessous de verre, légèrement sucré ou salé. Fait d'avoine, sans levain. Peut contenir du fromage, des dattes, du raisin ou des groseilles. Servi avec confiture de fraises et clotted cream.</p>
         </article>
 
-        <article class="scone-card" aria-labelledby="scone-americain">
+        <article class="scone-card scone-americain" aria-labelledby="scone-americain">
+          <div class="scone-card-img">
+            <img src="Images/Chocolate-Scones.jpg" alt="Scones aux pépites de chocolat dorés">
+          </div>
           <p class="scone-flag">Variations américaines</p>
           <h3 id="scone-americain">Scones Gourmands</h3>
           <p>Aux pépites de chocolat, aux cranberries, aux myrtilles ou aux noisettes — les États-Unis se sont approprié la recette avec beaucoup de générosité et de créativité.</p>
         </article>
 
-        <article class="scone-card" aria-labelledby="scone-ecossais">
+        <article class="scone-card scone-ecossais" aria-labelledby="scone-ecossais">
+          <div class="scone-card-img">
+            <img src="Images/potato_scones.png" alt="Tattie Scones écossais en triangle dorés à la poêle">
+          </div>
           <p class="scone-flag">Écosse & Irlande</p>
           <h3 id="scone-ecossais">Scone Soda & Tattie</h3>
           <p>Le Scone Soda tient son nom du bicarbonate de soude utilisé à la place du levain. Les Tattie Scones (Potato Scones) ressemblent à une crêpe et sont servis frits lors d'un déjeuner écossais.</p>
@@ -157,7 +166,10 @@
 
       </div>
       <div class="scones-bottom">
-        <article class="scone-card scone-card--centered" aria-labelledby="scone-australien">
+        <article class="scone-card scone-card--centered scone-australien" aria-labelledby="scone-australien">
+            <div class="scone-card-img">
+                <img src="Images/Pumpkin_Scones.jpg" alt="Scones à la citrouille dorés">
+            </div>
           <p class="scone-flag">Australie — années 70</p>
           <h3 id="scone-australien">Pumpkin Scones</h3>
           <p>Lady Flo Bjelke-Peterson, ancienne sénatrice et femme du premier ministre du Queensland, devint célèbre pour sa délicieuse recette de scones à la citrouille.</p>
@@ -182,6 +194,11 @@
     const isOpen = burgerBtn.classList.toggle('open');
     nav.classList.toggle('open', isOpen);
     burgerBtn.setAttribute('aria-expanded', isOpen);
+    if (isOpen) {
+      // Focus sur le premier lien à l'ouverture
+      const firstLink = nav.querySelector('a');
+      if (firstLink) firstLink.focus();
+    }
   });
 
   // Ferme le menu au clic sur un lien
@@ -191,6 +208,38 @@
       nav.classList.remove('open');
       burgerBtn.setAttribute('aria-expanded', 'false');
     });
+  });
+
+  // Ferme au clic en dehors
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('header')) {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Focus trap : Échap ferme le menu
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && burgerBtn.classList.contains('open')) {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+      burgerBtn.focus();
+    }
+    // Focus trap dans le menu ouvert
+    if (e.key === 'Tab' && burgerBtn.classList.contains('open')) {
+      const focusables = [...nav.querySelectorAll('a')];
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        burgerBtn.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        burgerBtn.focus();
+      }
+    }
   });
 </script>
 </body>

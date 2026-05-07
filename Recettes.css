@@ -31,6 +31,7 @@
 #contenu-pumpkin .recette-image img   { object-position: center 75%; }
 #contenu-choco .recette-image img    { object-position: center 25%; }
 #contenu-clotted .recette-image img  { object-position: center 70%; }
+#contenu-confiture .recette-image img  { object-position: center 60%; }
 
 /* ================================
    PAGE RECETTES
@@ -66,7 +67,7 @@
   border-bottom: 1px solid rgba(107, 66, 38, 0.12);
   padding: 0 40px;
   position: sticky;
-  top: 79px;
+  top: 75px;
   z-index: 90;
 }
 

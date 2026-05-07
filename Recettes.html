@@ -45,6 +45,15 @@
 
 <main id="main-content">
 
+  <nav aria-label="Fil d'ariane" class="breadcrumb">
+    <div class="breadcrumb-inner">
+      <ol>
+        <li><a href="Index.html">Accueil</a></li>
+        <li aria-current="page">Recettes</li>
+      </ol>
+    </div>
+  </nav>
+
   <!-- HERO RECETTES -->
   <section class="recettes-hero" aria-labelledby="titre-recettes">
     <div class="recettes-hero-inner">
@@ -113,7 +122,7 @@
                 <li>Incorporez les œufs un à un en battant bien entre chaque ajout. Ajoutez la vanille.</li>
                 <li>Tamisez la farine et incorporez-la délicatement à la spatule. Ajoutez le lait pour assouplir la pâte.</li>
                 <li>Répartissez la pâte dans les deux moules et enfournez <strong>20–25 min</strong>, jusqu'à ce qu'un cure-dent ressorte sec.</li>
-                <li>Laissez refroidir complètement sur une grille.</li>
+                <li>Sortez les gâteaux du four et laissez-les reposer <strong>10 min</strong> dans le moule avant de démouler. Laissez ensuite refroidir <strong>complètement</strong> sur une grille — minimum <strong>1 heure</strong>. Un gâteau encore chaud ferait fondre la crème.</li>
                 <li>Fouettez la crème en chantilly ferme. Étalez la confiture sur un gâteau, puis la crème. Disposez les fraises.</li>
                 <li>Posez le second gâteau par-dessus et saupoudrez de sucre glace.</li>
               </ol>
@@ -126,10 +135,10 @@
       </article>
 
       <!-- SCONES -->
-      <article class="recette-item" data-categorie="gateau" aria-labelledby="titre-scones">
+      <article class="recette-item" data-categorie="scones" aria-labelledby="titre-scones">
         <button class="recette-header" aria-expanded="false" aria-controls="contenu-scones">
           <div class="recette-header-left">
-            <span class="recette-categorie">Gâteau</span>
+            <span class="recette-categorie recette-categorie--scones">Scones</span>
             <h2 id="titre-scones" class="recette-titre">Scones Classiques</h2>
             <span class="recette-meta">
               <span><i data-lucide="clock" class="meta-icon"></i> 30 min</span>
@@ -566,6 +575,54 @@
       </article>
 
 
+      <!-- CONFITURE DE FRAISES -->
+      <article class="recette-item" data-categorie="creme" aria-labelledby="titre-confiture">
+        <button class="recette-header" aria-expanded="false" aria-controls="contenu-confiture">
+          <div class="recette-header-left">
+            <span class="recette-categorie recette-categorie--creme">Crèmes &amp; Accompagnements</span>
+            <h2 id="titre-confiture" class="recette-titre">Confiture de Fraises</h2>
+            <span class="recette-meta">
+              <span><i data-lucide="clock" class="meta-icon"></i> 45 min</span>
+              <span><i data-lucide="utensils" class="meta-icon"></i> 2 pots</span>
+              <span><i data-lucide="star" class="meta-icon"></i> Facile</span>
+            </span>
+          </div>
+          <span class="recette-chevron" aria-hidden="true">+</span>
+        </button>
+        <div class="recette-contenu" id="contenu-confiture" hidden>
+          <div class="recette-image">
+            <img src="Images/Confiture.jpg" alt="Confiture de fraises maison dans un pot en verre avec une cuillère en bois">
+          </div>
+          <div class="recette-grid">
+            <div class="recette-ingredients">
+              <h3>Ingrédients</h3>
+              <ul>
+                <li><span>1 kg</span> de fraises fraîches équeutées</li>
+                <li><span>750 g</span> de sucre à confiture (avec pectine)</li>
+                <li><span>2 c.à.s</span> de jus de citron</li>
+                <li class="separator">Matériel</li>
+                <li><span>—</span> 2 pots en verre stérilisés</li>
+                <li><span>—</span> grande casserole à fond épais</li>
+              </ul>
+            </div>
+            <div class="recette-etapes">
+              <h3>Préparation</h3>
+              <ol>
+                <li><strong>Stérilisez</strong> vos pots en les passant 10 min au four à 110°C ou en les ébouillantant. Laissez-les sécher à l'air.</li>
+                <li>Coupez les fraises en deux ou en quatre selon leur taille. Placez-les dans la casserole avec le sucre et le jus de citron.</li>
+                <li>Mélangez et laissez macérer <strong>30 min</strong> à température ambiante — le sucre va commencer à fondre.</li>
+                <li>Portez à ébullition à feu vif en remuant régulièrement. Écumez la mousse qui se forme en surface.</li>
+                <li>Maintenez une <strong>ébullition vive 10–15 min</strong>. Vérifiez la prise : déposez une goutte sur une assiette froide — elle doit figer et plisser quand vous la poussez du doigt.</li>
+                <li>Versez immédiatement dans les pots chauds, fermez et retournez-les <strong>5 min</strong> pour créer le vide. Remettez à l'endroit et laissez refroidir complètement.</li>
+              </ol>
+              <div class="recette-conseil">
+                <strong>Conservation :</strong> Les pots non ouverts se conservent 1 an dans un endroit frais et sombre. Une fois ouvert, gardez au réfrigérateur et consommez dans les 3 semaines.
+              </div>
+            </div>
+          </div>
+        </div>
+      </article>
+
       <!-- CLOTTED CREAM -->
       <article class="recette-item" data-categorie="creme" aria-labelledby="titre-clotted">
         <button class="recette-header" aria-expanded="false" aria-controls="contenu-clotted">
@@ -700,6 +757,10 @@
     const isOpen = burgerBtn.classList.toggle('open');
     nav.classList.toggle('open', isOpen);
     burgerBtn.setAttribute('aria-expanded', isOpen);
+    if (isOpen) {
+      const firstLink = nav.querySelector('a');
+      if (firstLink) firstLink.focus();
+    }
   });
 
   document.querySelectorAll('nav a').forEach(link => {
@@ -708,6 +769,35 @@
       nav.classList.remove('open');
       burgerBtn.setAttribute('aria-expanded', 'false');
     });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('header')) {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && burgerBtn.classList.contains('open')) {
+      burgerBtn.classList.remove('open');
+      nav.classList.remove('open');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+      burgerBtn.focus();
+    }
+    if (e.key === 'Tab' && burgerBtn.classList.contains('open')) {
+      const focusables = [...nav.querySelectorAll('a')];
+      const first = focusables[0];
+      const last = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        burgerBtn.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        burgerBtn.focus();
+      }
+    }
   });
 </script>
 </body>
